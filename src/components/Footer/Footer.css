@@ -1,0 +1,91 @@
+/* Footer.css */
+
+/* Fundo escuro e texto claro */
+.footer {
+    background-color: #2d3748;
+    color: #e2e8f0;
+    padding: 1rem 0;   /* diminua aqui (exemplo: de 2.5rem para 1rem) */
+    margin-top: 3rem;
+}
+  
+  /* Container centralizado com espaçamento horizontal */
+  .footer-container {
+    max-width: 1280px;       /* largura aproximada de 'container mx-auto' */
+    margin: 0 auto;
+    padding: 0 1.5rem;       /* px-6 em Tailwind equivale a 1.5rem */
+  }
+  
+  /* Grid de 1 coluna no mobile, 3 colunas a partir de 768px */
+  .footer-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;               /* gap-8 em Tailwind equivale a 2rem */
+  }
+  
+  @media (min-width: 768px) {
+    .footer-container {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  /* Cada seção dentro do footer */
+  .footer-section h3 {
+    font-size: 1.25rem;      /* text-xl no Tailwind */
+    font-weight: 600;        /* font-semibold */
+    margin-bottom: 1rem;     /* mb-4 equivale a 1rem */
+  }
+  
+  /* Lista de links institucionais */
+  .footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-list li {
+    margin-bottom: 0.5rem;   /* space-y-2 equivale a 0.5rem */
+  }
+  
+  /* Estilo dos links (hover para ficar branco) */
+  .footer-list li a,
+  .footer-section p a {
+    color: inherit;          /* herda a cor #e2e8f0 */
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+  }
+  
+  .footer-list li a:hover,
+  .footer-section p a:hover {
+    color: #ffffff;          /* cor branca no hover */
+  }
+  
+  /* Estilo da seção de contato */
+  .footer-section p {
+    margin: 0.5rem 0;
+  }
+  
+  /* Links das redes sociais: exibidos em linha com espaçamento */
+  .footer-social {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;               /* espaço entre cada link */
+  }
+  
+  .footer-social a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease-in-out;
+  }
+  
+  .footer-social a:hover {
+    color: #ffffff;
+  }
+  
+  /* Estilo da linha de copyright */
+  .footer-copy {
+    margin-top: 1rem;        /* espaço acima do texto */
+    font-size: 0.875rem;     /* text-sm no Tailwind equivale a 0.875rem */
+    color: #a0aec0;          /* gray-400 em Tailwind (#a0aec0) */
+  }
+  

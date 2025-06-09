@@ -1,0 +1,64 @@
+
+  
+
+ 
+/* Footer no fim */
+.footer {
+  background-color: #3c1d6b;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* ...existing code... */
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: url("/imagens/fundo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main {
+  flex: 1;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem;
+}
+
+.container-alinhar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Ajusta tamanho relativo dos componentes */
+.container-alinhar > :first-child {
+  flex: 1; /* Slogan */
+  min-width: 300px;
+}
+
+.container-alinhar > :last-child {
+  flex: 2; /* Lista de Doações */
+  min-width: 400px;
+}
+
+
+/* ...existing code... */
