@@ -8,6 +8,7 @@ import Slogan from "@/components/Slogan/Slogan";
 import CardsGrid from "@/components/Card1/CardsGrid";
 
 import "../globals.css";
+import AdicionarDoacao from "@/components/AdicionarDoação/AdicionarDoacao";
 
 export default function Adicionar() {
   return (
@@ -16,7 +17,7 @@ export default function Adicionar() {
 
       <main className="content">
         <div className="container-alinhar">
-          <DoacoesListadas />
+          <AdicionarDoacao />
         </div>
       </main>
 
