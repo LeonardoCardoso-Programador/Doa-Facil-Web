@@ -3,12 +3,14 @@ import Card1 from "./Card1";
 import "./CardsGrid.css";
 
 function CardsGrid() {
-  // Cria um array de 4 itens e renderiza um <Card1 /> para cada
   return (
-    <div className="cards-grid">
-      {Array.from({ length: 4 }).map((_, idx) => (
-        <Card1 key={idx} />
-      ))}
+    <div className="cards-grid-wrapper">
+      <h1 className="cards-title">Relato dos nossos colaboradores</h1>
+      <div className="cards-grid">
+        {Array.from({ length: 4 }).map((_, idx) => (
+          <Card1 key={idx} />
+        ))}
+      </div>
     </div>
   );
 }

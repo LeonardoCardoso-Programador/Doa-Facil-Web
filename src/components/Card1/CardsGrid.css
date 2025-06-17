@@ -1,5 +1,5 @@
 .cards-grid {
-  display: grid;
+  display: flex;
   /* 2 colunas em telas pequenas, 4 em telas maiores */
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;

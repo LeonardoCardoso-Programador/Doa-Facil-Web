@@ -2,6 +2,8 @@
 import React from "react";
 import Image from "next/image";
 import "./DoacoesListadas.css";
+import Link from "next/link";
+
 
 const DOACOES = Array.from({ length: 5 }).map((_, i) => ({
   id: i,
@@ -65,9 +67,9 @@ export default function DoacoesListadas() {
           Doa Fácil é uma plataforma online que facilita a realização de doações
           para instituições sociais, ONGs e projetos beneficentes{" "}
         </p>
-        <a href="#" className="slogan-button">
+        <Link href="/adicionar" className="slogan-button">
           Faça sua Parte
-        </a>
+        </Link>
       </aside>
     </section>
   );

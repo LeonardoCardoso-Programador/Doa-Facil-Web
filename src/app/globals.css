@@ -21,11 +21,14 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-image: url("/imagens/fundo.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background-image: url("/imagens/fundo.jpg"), url("/imagens/fundo2.webp");
+  background-repeat: no-repeat, repeat; /* A primeira não se repete, a segunda sim */
+  background-size: cover, contain;
+  background-position: top, bottom;
+  background-size: 100%; /* Amplia a imagem em 150% do tamanho do container */
+
 }
+
 
 main {
   flex: 1;
@@ -60,5 +63,8 @@ main {
   min-width: 400px;
 }
 
+.card-wrapper {
+  margin-top: 150px;
+}
 
 /* ...existing code... */
