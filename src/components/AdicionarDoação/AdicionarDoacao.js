@@ -70,35 +70,33 @@ export default function AdicionarDoacao() {
               Adicionar
             </button>
           </div>
-
-          <aside className="slogan-lateral">
-            <div className="image-uploader">
-              {preview ? (
-                <img src={preview} alt="Preview" className="preview" />
-              ) : (
-                <div className="upload-placeholder">
-                  <Image
-                    src="/imagens/ic_adicionar_imagem.png"
-                    alt="Upload"
-                    width={60}
-                    height={60}
-                    unoptimized // Evita erro em ambientes sem domínio configurado
-                  />
-                  <p>Clique para adicionar imagem</p>
-                </div>
-              )}
-              <input
-                type="file"
-                accept="image/*"
-                className="file-input"
-                onChange={handleImageChange}
-              />
-            </div>
-          </aside>
         </form>
-
-    
       </div>
+      <aside className="slogan-lateral">
+        <div className="image-uploader">
+          {preview ? (
+            // Aqui está o problema: está usando <img> ao invés de <Image />
+            <img src={preview} alt="Preview" className="preview" />
+          ) : (
+            <div className="upload-placeholder">
+              <Image
+                src="/imagens/ic_adicionar_imagem.png"
+                alt="Upload"
+                width={60}
+                height={60}
+                unoptimized // Evita erro em ambientes sem domínio configurado
+              />
+              <p>Clique para adicionar imagem</p>
+            </div>
+          )}
+          <input
+            type="file"
+            accept="image/*"
+            className="file-input"
+            onChange={handleImageChange}
+          />
+        </div>
+      </aside>
     </section>
   );
 }
