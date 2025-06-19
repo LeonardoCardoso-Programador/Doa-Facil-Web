@@ -59,4 +59,43 @@
     background-color: var(--accent-color);
     box-shadow: 0 6px 10px rgba(46, 204, 64, 0.5);
   }
+
+  .image-uploader {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 0.3s;
+    margin-left: 85px;
+  }
   
+  .image-uploader:hover {
+    border-color: #999;
+  }
+
+  .upload-placeholder {
+    text-align: center;
+    color: #777;
+  }
+
+  .file-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
