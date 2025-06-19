@@ -28,10 +28,10 @@ function NavBar() {
           <Link href="/">Início</Link>
         </li>
         <li>
-          <Link href="/sobre">Minhas Doações</Link>
+          <Link href="/perfil">Minhas Doações</Link>
         </li>
         <li>
-          <Link href="/contato">Meu Perfil</Link>
+          <Link href="/perfil">Meu Perfil</Link>
         </li>
       </ul>
     </nav>
