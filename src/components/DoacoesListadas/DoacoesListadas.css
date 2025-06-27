@@ -127,7 +127,7 @@
 }
 
 .slogan-lateral {
-  flex: 0 0 300px;
+  flex: 0 0 220px; /* ou menos */
   background: var(--secondary-color);
   color: #fff;
   padding: 1.5rem;

@@ -7,9 +7,10 @@ import Footer from "@/components/Footer/Footer";
 import Slogan from "@/components/Slogan/Slogan";
 import CardsGrid from "@/components/Card1/CardsGrid";
 
-import "../globals.css";
+import "../perfil/perfil.css";
 import AdicionarDoacao from "@/components/AdicionarDoação/AdicionarDoacao";
 import CamposPerfil from "@/components/CamposPerfil/CamposPerfil";
+import CardPerfil from "@/components/CardsPerfil/CardsPerfil";
 
 export default function Adicionar() {
   return (
@@ -17,11 +18,14 @@ export default function Adicionar() {
       <NavBar />
 
       <main className="content">
-        <div className="container-alinhar">
+        <div className="alinhamento-horizontal">
+          <div className="container-alinhar">
             <CamposPerfil />
+          </div>
+
+          <CardPerfil />
         </div>
       </main>
-
       <footer className="footer">
         <Footer />
       </footer>

@@ -2,7 +2,7 @@ import "./CamposPerfil.css";
 
 export default function CamposPerfil() {
   return (
-    <div className=".campos-perfil-wrapper ">
+    <div className="campos-perfil-wrapper ">
       <div className="perfil-card">
         <p className="texto-adicionar-doacao">Meu Perfil</p>
 
